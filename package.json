@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@google-cloud/firestore": "9.4.1",
-    "@google-cloud/storage": "9.0.0"
+    "@google-cloud/storage": "9.1.0"
   },
   "license": "MIT",
   "engines": {
